@@ -3,29 +3,29 @@
 ?>
 
 <div class="crumbs">
-  <a href="<?= e(url('/')) ?>">Syllabus</a> &nbsp;/&nbsp; Terminology &amp; Referee Rules
+  <a href="<?= e(url('/')) ?>"><?= e(term('nav_curriculum')) ?></a> &nbsp;/&nbsp; Terminology &amp; Rules
 </div>
 
 <div class="mod-head">
-  <div class="eyebrow">Dojo Vocabulary &amp; Competition Rules · 用語集</div>
-  <h1>Japanese Terminology &amp; Referee Signals</h1>
+  <div class="eyebrow"><?= e(term('venue')) ?> Vocabulary &amp; Unified Rules</div>
+  <h1>Terminology &amp; Rules</h1>
   <p class="lede">
-    Essential Japanese terms, commands, and referee rules required for Senior Kyu and Dan examinations.
+    Essential MMA striking, wrestling, grappling, and Unified Rules terminology.
   </p>
 </div>
 
 <div class="panel">
   <div class="search-wrap">
-    <input type="text" id="term-search" placeholder="Search terminology (Japanese, Romaji, English)..." class="term-search-box">
+    <input type="text" id="term-search" placeholder="Search terminology (Term, Context, Meaning)..." class="term-search-box">
   </div>
 
   <div class="throw-table-wrap">
     <table class="throw-table" id="terms-table">
       <thead>
         <tr>
-          <th>Kanji / Kana</th>
-          <th>Rōmaji</th>
-          <th>English Meaning</th>
+          <th>Term</th>
+          <th>Category / Context</th>
+          <th>Meaning</th>
         </tr>
       </thead>
       <tbody>

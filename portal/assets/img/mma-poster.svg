@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" width="800" height="780" role="img" aria-label="Mixed Martial Arts Curriculum Overview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="780" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="732" rx="14" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="64" y="56" width="672" height="108" rx="14" fill="#18181B"/>
+  <rect x="64" y="156" width="672" height="8" fill="#EF4444"/>
+  <text x="400" y="106" font-family="'DM Sans', system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">Mixed Martial Arts</text>
+  <text x="400" y="138" font-family="'DM Sans', system-ui, sans-serif" font-size="17" font-weight="500" fill="#E2E8F0" text-anchor="middle">Striking, Wrestling, Grappling &amp; Cage Craft</text>
+  <rect x="64" y="195" width="672" height="86" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="82" y="215" width="170" height="46" rx="8" fill="#E4E4E7"/>
+  <text x="167" y="244" font-family="'DM Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#18181B" text-anchor="middle">FOUNDATIONS</text>
+  <text x="276" y="244" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1E293B">Stance, Footwork, Jab-Cross &amp; Breakfalls</text>
+  <rect x="64" y="301" width="672" height="86" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="82" y="321" width="170" height="46" rx="8" fill="#27272A"/>
+  <text x="167" y="350" font-family="'DM Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">CLINCH &amp; WRESTLING</text>
+  <text x="276" y="350" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1E293B">Underhooks, Cage Wall-Walk &amp; Takedowns</text>
+  <rect x="64" y="407" width="672" height="86" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="82" y="427" width="170" height="46" rx="8" fill="#991B1B"/>
+  <text x="167" y="456" font-family="'DM Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">GROUND &amp; SUBS</text>
+  <text x="276" y="456" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1E293B">Guard Retention, Passing, GnP &amp; Finishes</text>
+  <rect x="64" y="513" width="672" height="86" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="82" y="533" width="170" height="46" rx="8" fill="#DC2626"/>
+  <text x="167" y="562" font-family="'DM Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">FIGHT CAMP</text>
+  <text x="276" y="562" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1E293B">Rounds, Conditioning &amp; Tactical Gameplans</text>
+  <rect x="64" y="619" width="672" height="86" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="82" y="639" width="170" height="46" rx="8" fill="#111827"/>
+  <text x="167" y="668" font-family="'DM Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#FBBF24" text-anchor="middle">COMPETITION</text>
+  <text x="276" y="668" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1E293B">Unified Rules, Weigh-Ins &amp; Bout Analytics</text>
+  <text x="400" y="742" font-family="'DM Sans', system-ui, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">DOGYMPORTAL · WHITELABEL CURRICULUM &amp; TRAINING SYSTEM</text>
+</svg>

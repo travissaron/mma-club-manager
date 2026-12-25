@@ -11,11 +11,11 @@ $biraki2026 = [
 ?>
 
 <div class="crumbs">
-  <a href="<?= e(url('/')) ?>">Syllabus</a> &nbsp;/&nbsp; Kata (Formal Forms)
+  <a href="<?= e(url('/')) ?>"><?= e(term('nav_curriculum')) ?></a> &nbsp;/&nbsp; Kata (Formal Forms)
 </div>
 
 <div class="mod-head">
-  <div class="eyebrow">The Classical Forms of Kodokan Judo · 形</div>
+  <div class="eyebrow">The Classical Forms of Kodokan Judo</div>
   <h1>Kata (Formal Forms &amp; 2026 Kodokan Kagami Biraki)</h1>
   <p class="lede">
     Kata preserves the theoretical and martial principles of Judo in pure form. Explore demonstrations from the
