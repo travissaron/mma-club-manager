@@ -8,25 +8,25 @@ $discRanks = user_discipline_ranks($user);
 $bday = user_birthday_status($user);
 ?>
 
-<!-- The Three Core Mottos of Judo in Prominent Calligraphy -->
+<!-- Core MMA Pillars in Prominent Display -->
 <section class="motto-showcase">
   <div class="motto-card">
-    <div class="motto-kanji">精力善用</div>
-    <div class="motto-romaji">Seiryoku Zen'yō</div>
-    <div class="motto-trans">Maximum Efficiency, Minimum Effort</div>
-    <div class="motto-sub">Jigoro Kano · Shihan (1860–1938)</div>
+    <div class="motto-kanji">Integrate</div>
+    <div class="motto-romaji">Seamless Range Flow</div>
+    <div class="motto-trans">Striking · Wrestling · Cage · Ground</div>
+    <div class="motto-sub">Connect all four phases smoothly</div>
   </div>
   <div class="motto-card">
-    <div class="motto-kanji">自他共栄</div>
-    <div class="motto-romaji">Jita Kyōei</div>
-    <div class="motto-trans">Mutual Welfare &amp; Benefit</div>
-    <div class="motto-sub">Jigoro Kano · Shihan (1860–1938)</div>
+    <div class="motto-kanji">Smart Work</div>
+    <div class="motto-romaji">Longevity First</div>
+    <div class="motto-trans">Technical Sparring &amp; Safe Weight</div>
+    <div class="motto-sub">Protect your brain and training partners</div>
   </div>
   <div class="motto-card motto-fukuda">
-    <div class="motto-kanji">剛く 優しく 美しく</div>
-    <div class="motto-romaji">Tsuyoku · Yasashiku · Utsukushiku</div>
-    <div class="motto-trans">Be Strong · Be Gentle · Be Beautiful</div>
-    <div class="motto-sub">Keiko Fukuda · Shihan (10th Dan US / 9th Dan Kodokan, 1913–2013)</div>
+    <div class="motto-kanji">Respect</div>
+    <div class="motto-romaji">The Tap &amp; Ref</div>
+    <div class="motto-trans">Preparedness Under Pressure</div>
+    <div class="motto-sub">Leave the ego off the mat</div>
   </div>
 </section>
 
@@ -38,7 +38,7 @@ $bday = user_birthday_status($user);
       <?php if ($bday['fulfilled']): ?>
         <span>🎂🥋 Birthday Throws Tradition fulfilled for <?= (int)$bday['year'] ?> (<strong><?= (int)$bday['age'] ?> throws</strong>)!</span>
       <?php else: ?>
-        <span>Judo tradition: be thrown by the class <strong><?= (int)$bday['age'] ?> times</strong> (once for each year of your age)!</span>
+        <span>Gym birthday tradition: complete <strong><?= (int)$bday['age'] ?> bag/pad strikes</strong> or <strong><?= (int)$bday['age'] ?> burpees</strong>!</span>
       <?php endif; ?>
     </div>
     <?php if (!$bday['fulfilled']): ?>
@@ -142,26 +142,23 @@ $bday = user_birthday_status($user);
       </div>
     </div>
     <div class="pathway-box">
-      <strong>1. Sequential Japanese Recitation (U13+)</strong>
+      <strong>1. 4-Phase Integration</strong>
       <ul>
-        <li>When the assessor or panel calls <em>"Now perform the required Go-Kyu"</em>, candidates U13 and above recite each throw in Japanese and execute in canonical order.</li>
-        <li>For Kids under 13, examiners may call the throw and assist with left/right sides.</li>
+        <li>Connect Striking, Wrestling/Takedowns, Cage Clinch, and Ground &amp; Pound / Submissions seamlessly.</li>
       </ul>
     </div>
     <div class="pathway-box">
-      <strong>2. Standard &amp; Advanced Grade Tracks</strong>
+      <strong>2. Fight Camp &amp; Sparring Safety</strong>
       <ul>
-        <li>Candidates performing prescribed Kata (e.g. <strong>Kodomo-no-Kata</strong> for Kids, or extra Nage/Katame sets for Seniors) earn an <strong>Advanced Grade</strong>.</li>
-        <li>If the Advanced Kata is not passed, the student still receives their Standard Grade with constructive guidance.</li>
+        <li>Track 6–8 week camp conditioning, sparring intensity, walk-around weight, and medical clearances.</li>
       </ul>
     </div>
     <div class="pathway-box" style="margin-bottom:0;">
-      <strong>3. Four Progression Pathways</strong>
+      <strong>3. Level 1–5 Progression</strong>
       <ul>
-        <li><strong>Contest</strong>: Min 6 mo · 30/50/100 pts</li>
-        <li><strong>Knowledge</strong>: Min 9 mo · Full technical, kata &amp; refereeing</li>
-        <li><strong>Batsugun (抜群)</strong>: Consecutive wins <strong>by Ippon</strong> vs equal/higher rank (time waived)</li>
-        <li><strong>Complete</strong>: Combined Contest + Knowledge mastery</li>
+        <li><strong>Levels 1–2</strong>: Guard/stance, basic boxing/kicks, sprawl &amp; bottom survival</li>
+        <li><strong>Levels 3–4</strong>: Takedown feints, wall-walks &amp; submission chains</li>
+        <li><strong>Level 5</strong>: Full 4-phase fight-team readiness &amp; coaching</li>
       </ul>
       <div class="small muted" style="margin-top:8px; padding-top:8px; border-top:1px solid var(--border);">
         <strong>Your Readiness (<?= e($nextGrade['name']) ?>):</strong>
@@ -181,8 +178,8 @@ $bday = user_birthday_status($user);
     <div>
       <h2>The Grading Syllabus</h2>
       <p class="section-note">
-        Matched to Judo Australia (JA) and university/senior club standards so that a pass equates to recognized national technical requirements.
-        Cards clearly indicate your <strong>Previous</strong>, <strong>Current</strong>, and <strong>Next Target</strong> grades.
+        Gym 4-Phase MMA curriculum (Levels 1–5) mapped to domestic (<strong>IMMAF Australia / State Combat Sports Commissions</strong>) and international (<strong>Unified Rules of MMA / IMMAF</strong>) weight, scoring, and camp-compliance standards (independent &amp; unaffiliated).
+        Cards clearly indicate your <strong>Previous</strong>, <strong>Current</strong>, and <strong>Next Target</strong> levels.
       </p>
     </div>
   </div>
@@ -252,88 +249,60 @@ $bday = user_birthday_status($user);
 <section class="libraries-section">
   <h2>Technical Reference Libraries &amp; Logs</h2>
   <div class="lib-grid">
-    <a href="<?= e(url('/gokyo')) ?>" class="lib-card">
-      <div class="lib-icon">🥋</div>
+    <a href="<?= e(url('/fundamentals')) ?>" class="lib-card">
+      <div class="lib-icon">⛩️</div>
       <div class="lib-content">
-        <h3>Gokyo-no-Waza (40 Throws)</h3>
-        <p>All 5 traditional groups numbered 1–8 for sequential recitation with Kodokan video timestamps.</p>
+        <h3>MMA Pillars &amp; Sparring Safety</h3>
+        <p>Range integration, brain-health sparring culture, safe weight management, and tap etiquette.</p>
       </div>
     </a>
-    <a href="<?= e(url('/katame')) ?>" class="lib-card">
-      <div class="lib-icon">🤼</div>
+    <a href="<?= e(url('/phases')) ?>" class="lib-card">
+      <div class="lib-icon">🥊</div>
       <div class="lib-content">
-        <h3>Katame-Waza Groundwork</h3>
-        <p>Pins (Osaekomi), Strangles (Shime), and Joint Locks (Kansetsu) with escapes &amp; turnovers.</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/newaza')) ?>" class="lib-card">
-      <div class="lib-icon">🔄</div>
-      <div class="lib-content">
-        <h3>Ne-Waza (Guard Passes &amp; Roll Overs)</h3>
-        <p>Moving past the legs (Ashi-nuki / Gādo Pasu) and turtle/prone turnovers (Kame-tori / Kaeshi).</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/shimmeisho')) ?>" class="lib-card">
-      <div class="lib-icon">⚡</div>
-      <div class="lib-content">
-        <h3>Shimmeisho-no-Waza &amp; Kodokan 67 / 100</h3>
-        <p>UWA Judo Shimmeisho-no-Waza, Kodokan 67 (less Gokyo) and 2017 Kodokan 100 taxonomy.</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/additional-waza')) ?>" class="lib-card">
-      <div class="lib-icon">🔗</div>
-      <div class="lib-content">
-        <h3>Additional Waza (Renraku, Kaeshi, Atemi &amp; Kappō)</h3>
-        <p>Combinations into/out of every Gokyo, counters against/resulting each Gokyo, Atemi-Waza &amp; Kyūsho, and Kappō.</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/kata')) ?>" class="lib-card">
-      <div class="lib-icon">📜</div>
-      <div class="lib-content">
-        <h3>Kodokan Kata &amp; 2026 Kagami Biraki</h3>
-        <p>2026 Kodokan Kagami Biraki videos, Kodomo, Nage, Gō, Seiryoku Zen'yō, Itsutsu &amp; Koshiki-no-Kata.</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/historical')) ?>" class="lib-card">
-      <div class="lib-icon" aria-hidden="true">🏯</div>
-      <div class="lib-content">
-        <h3>Historical Forms (Koryū Lineage)</h3>
-        <p>Tenjin Shin'yō-ryū Jūjutsu, Kappō &amp; Tenshin Shōden Katori Shintō-ryū classical curricula.</p>
-      </div>
-    </a>
-    <a href="<?= e(url('/adaptive')) ?>" class="lib-card">
-      <div class="lib-icon" aria-hidden="true">♿</div>
-      <div class="lib-content">
-        <h3>Adaptive Judo &amp; Accessibility</h3>
-        <p>Extended descriptions, full subtitles, bilingual English/Japanese Braille companion booklet &amp; display settings.</p>
+        <h3>4-Phase MMA Matrix</h3>
+        <p>Striking, Wrestling/Takedowns, Cage Clinch &amp; Wall-Work, and Ground &amp; Pound / Submissions.</p>
       </div>
     </a>
     <a href="<?= e(url('/officiating')) ?>" class="lib-card">
       <div class="lib-icon">⚖️</div>
       <div class="lib-content">
-        <h3>Refereeing &amp; Coaching</h3>
-        <p>IJF Sport &amp; Organisation Rules PDF, Judo Australia Refereeing, and Coach Accreditation.</p>
+        <h3>Unified Rules &amp; Fight Camp</h3>
+        <p>10-Point Must judging, Amateur vs Pro rules, and 6–8 week camp &amp; medical tracking.</p>
+      </div>
+    </a>
+    <a href="<?= e(url('/adaptive')) ?>" class="lib-card">
+      <div class="lib-icon" aria-hidden="true">♿</div>
+      <div class="lib-content">
+        <h3>Adaptive MMA Guidelines</h3>
+        <p>Inclusive striking, seated clinch, and ground grappling adaptations.</p>
+      </div>
+    </a>
+    <a href="<?= e(url('/terminology')) ?>" class="lib-card">
+      <div class="lib-icon">📖</div>
+      <div class="lib-content">
+        <h3>MMA Terminology Glossary</h3>
+        <p>Striking, wrestling, cage, and submission terminology.</p>
       </div>
     </a>
     <a href="<?= e(url('/fights')) ?>" class="lib-card">
       <div class="lib-icon">🏆</div>
       <div class="lib-content">
-        <h3>Shiai Fight Record</h3>
-        <p>Competition bouts with dual classical &amp; modern scoring (Ippon, Waza-ari, Yuko, Koka, Chui, Shido).</p>
+        <h3>Amateur &amp; Pro Bout Record</h3>
+        <p>Track bouts from Strawweight (-52.2 kg) to Heavyweight (-120.2 kg) across age divisions.</p>
       </div>
     </a>
     <a href="<?= e(url('/training')) ?>" class="lib-card">
       <div class="lib-icon">📓</div>
       <div class="lib-content">
-        <h3>Training &amp; Conditioning Log</h3>
-        <p>Log mat attendance, randori, kata practice, weights, running, and cross-training hours.</p>
+        <h3>Camp &amp; Conditioning Log</h3>
+        <p>Log striking, wrestling, BJJ, sparring rounds, strength, and roadwork.</p>
       </div>
     </a>
     <a href="<?= e(url('/kiosk')) ?>" class="lib-card">
       <div class="lib-icon">📱</div>
       <div class="lib-content">
-        <h3>Dojo Entrance Sign-In Kiosk</h3>
-        <p>Tablet-friendly 1-tap mat sign-in for students arriving at the dojo or gym.</p>
+        <h3>Gym Entrance Kiosk</h3>
+        <p>Tablet-friendly 1-tap mat check-in for fighters and members.</p>
       </div>
     </a>
   </div>

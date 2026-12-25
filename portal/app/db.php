@@ -549,12 +549,12 @@ function db_migrate(): void {
     if ($prodCount === 0) {
         $now = now();
         $starterProds = [
-            ['Club Gi (White)', 'Gi / Uniform', 'one_off', null, 135.00, 'Heavyweight double-weave judogi with club crest.'],
-            ['Official Obi (Belt) — Kyu / Dan', 'Belts', 'one_off', null, 25.00, 'Standard competition-grade judo belt.'],
-            ['Club Embroidered Patch', 'Patches', 'one_off', null, 18.00, 'Sew-on club crest patch for gi or gear bag.'],
-            ['Kodokan & Club Study Guide', 'Books', 'one_off', null, 35.00, 'Printed syllabus & terminology handbook.'],
-            ['Monthly Dojo Training Membership', 'Membership', 'recurring', 'monthly', 110.00, 'Unlimited weekly mat sessions (billed monthly via Dolibarr/Stripe).'],
-            ['Term Mat Pass (10 Weeks)', 'Membership', 'recurring', 'quarterly', 280.00, 'Full school-term training pass.'],
+            ['16oz Sparring Gloves & Hand Wraps', 'Protective Gear', 'one_off', null, 125.00, 'Leather 16oz sparring gloves with 4.5m cotton hand wraps.'],
+            ['MMA Shin Guards (Slip-On)', 'Protective Gear', 'one_off', null, 85.00, 'Contoured instep/shin guards for MMA sparring.'],
+            ['Academy Rashguard & Fight Shorts', 'Apparel', 'one_off', null, 115.00, 'Sublimated rashguard and stretch fight shorts.'],
+            ['4-Phase MMA Curriculum Guide', 'Books', 'one_off', null, 35.00, 'Printed Striking, Wrestling, Cage & Ground handbook.'],
+            ['Monthly Unlimited Fight Gym Membership', 'Membership', 'recurring', 'monthly', 150.00, 'Unlimited striking, wrestling, BJJ & MMA classes (billed monthly via Dolibarr/Stripe).'],
+            ['8-Week Fight Camp Pass', 'Membership', 'recurring', 'quarterly', 320.00, 'Full 8-week fight camp & conditioning block.'],
         ];
         $insP = $db->prepare("INSERT INTO store_products (name, category, billing_type, billing_interval, price_aud, description, active, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, 1, ?, ?)");
         foreach ($starterProds as $sp) {
@@ -760,24 +760,16 @@ function user_age_and_division(?string $dob): array {
         ];
     }
 
-    $isVet = ($compAge >= 30);
+    $isVet = ($compAge >= 35);
     $vetCode = null;
     if ($isVet) {
-        $bracket = min(11, (int)floor(($compAge - 30) / 5) + 1);
-        $low = 30 + ($bracket - 1) * 5;
-        $high = ($bracket === 11) ? '80+' : ($low . '–' . ($low + 4));
-        $vetCode = "M{$bracket}/F{$bracket} ({$high})";
-        $divLabel = "Veterans / Masters · {$vetCode}";
-    } elseif ($compAge >= 21) {
-        $divLabel = 'Senior (21+)';
+        $divLabel = 'Masters / Veterans (35+)';
     } elseif ($compAge >= 18) {
-        $divLabel = 'Junior (18–20)';
-    } elseif ($compAge >= 15) {
-        $divLabel = 'Cadet (15–17)';
-    } elseif ($compAge >= 13) {
-        $divLabel = 'Senior Boys / Girls (13–14)';
+        $divLabel = 'Adult (18+ · Amateur / Pro)';
+    } elseif ($compAge >= 12) {
+        $divLabel = 'Youth (12–17)';
     } else {
-        $divLabel = 'Kids / Mons (Under 13)';
+        $divLabel = 'Kids Grappling (Under 12)';
     }
 
     return [
@@ -1301,18 +1293,12 @@ function fight_normalize_event_level(?string $level): string {
 
 function fight_division_presets(): array {
     return [
-        'Senior Men',
-        'Senior Women',
-        'Senior Open Weight',
-        'Veterans / Masters',
-        'Veterans Men',
-        'Veterans Women',
-        'Junior (U21)',
-        'Cadet (U18)',
-        'Senior Boys / Girls (U15)',
-        'Kyu Grades',
-        'Dan Grades',
-        'Adaptive / VI (J1/J2)',
+        'Kids Grappling (Under 12)',
+        'Youth (12–17)',
+        'Amateur Adult (18+)',
+        'Pro Adult (18+)',
+        'Masters / Veterans (35+)',
+        'Adaptive / Inclusive',
     ];
 }
 
@@ -1741,21 +1727,16 @@ function user_fight_stats(int $userId): array {
 function judo_weight_classes(): array {
     return [
         '' => '— Not Set —',
-        '-60 kg (Men / U21)' => '-60 kg (IJF Men)',
-        '-66 kg (Men / U21)' => '-66 kg (IJF Men)',
-        '-73 kg (Men / U21)' => '-73 kg (IJF Men)',
-        '-81 kg (Men / U21)' => '-81 kg (IJF Men)',
-        '-90 kg (Men / U21)' => '-90 kg (IJF Men)',
-        '-100 kg (Men / U21)' => '-100 kg (IJF Men)',
-        '+100 kg (Men / U21)' => '+100 kg (IJF Men Heavyweight)',
-        '-48 kg (Women / U21)' => '-48 kg (IJF Women)',
-        '-52 kg (Women / U21)' => '-52 kg (IJF Women)',
-        '-57 kg (Women / U21)' => '-57 kg (IJF Women)',
-        '-63 kg (Women / U21)' => '-63 kg (IJF Women)',
-        '-70 kg (Women / U21)' => '-70 kg (IJF Women)',
-        '-78 kg (Women / U21)' => '-78 kg (IJF Women)',
-        '+78 kg (Women / U21)' => '+78 kg (IJF Women Heavyweight)',
-        'Open Weight' => 'Open Weight (Unrestricted)',
+        '-52.2 kg (Strawweight)' => '-52.2 kg / 115 lb (Strawweight)',
+        '-56.7 kg (Flyweight)' => '-56.7 kg / 125 lb (Flyweight)',
+        '-61.2 kg (Bantamweight)' => '-61.2 kg / 135 lb (Bantamweight)',
+        '-65.8 kg (Featherweight)' => '-65.8 kg / 145 lb (Featherweight)',
+        '-70.3 kg (Lightweight)' => '-70.3 kg / 155 lb (Lightweight)',
+        '-77.1 kg (Welterweight)' => '-77.1 kg / 170 lb (Welterweight)',
+        '-83.9 kg (Middleweight)' => '-83.9 kg / 185 lb (Middleweight)',
+        '-93.0 kg (Light Heavyweight)' => '-93.0 kg / 205 lb (Light Heavyweight)',
+        '-120.2 kg (Heavyweight)' => '-120.2 kg / 265 lb (Heavyweight)',
+        'Openweight' => 'Openweight',
     ];
 }
 
